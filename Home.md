@@ -6,4 +6,3 @@ This is full documentation of Technical Design Document of this Project. [TDD In
 | --- | --- | --- | --- |
 | 11 - 09 - 2021 | 0.0 | Fahri Darmawan | Initial Document |
 | 05 - 10 - 2021 | 0.1 | Fahri Darmawan | Penambahan fitur : Load and Save from local and cloud|
-||||
